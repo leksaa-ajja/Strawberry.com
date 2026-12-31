@@ -1,5 +1,5 @@
-// Add the official Kira Music links here before publishing.
+// Official Kira Music website links.
 window.KIRA_SITE_CONFIG = {
   inviteUrl: "",
-  supportUrl: ""
+  supportUrl: "https://discord.gg/aEdBBJcaFv"
 };
