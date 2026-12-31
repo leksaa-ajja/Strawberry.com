@@ -1,6 +1,6 @@
-# Kira Music Website
+# Strawberry 🍓 Website
 
-A responsive static landing page for Kira Music, built with HTML, CSS and vanilla JavaScript. No build step or paid hosting is required.
+A responsive static landing page for Strawberry 🍓, built with HTML, CSS and vanilla JavaScript. No build step or paid hosting is required.
 
 ## Run locally
 
@@ -8,16 +8,16 @@ Open `index.html` in a browser.
 
 ## Configure official links
 
-Edit `site-config.js` and add the real Kira Music Discord invite and support server URLs:
+Edit `site-config.js` and add the official Strawberry Discord bot invite URL. The support server is already configured.
 
 ```js
-window.KIRA_SITE_CONFIG = {
+window.STRAWBERRY_SITE_CONFIG = {
   inviteUrl: "YOUR_OFFICIAL_INVITE_URL",
-  supportUrl: "YOUR_OFFICIAL_SUPPORT_URL"
+  supportUrl: "https://discord.gg/aEdBBJcaFv"
 };
 ```
 
-The invite and support buttons stay inactive until real links are configured.
+The invite button stays inactive until the real bot invite URL is configured.
 
 ## Deploy with Netlify
 
