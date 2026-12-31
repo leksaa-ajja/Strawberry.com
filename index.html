@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="Meet Kira Music — a smooth, feature-rich Discord music bot.">
+  <title>Kira Music — Your Discord, in rhythm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kira Music home">
+      <span class="brand-mark">♫</span><span>KIRA<span class="brand-muted"> MUSIC</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta invite-link" href="#invite">Add to Discord <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR SERVER. YOUR SOUND.</div>
+        <h1>Give your Discord<br> a <span class="gradient-text">better rhythm.</span></h1>
+        <p class="hero-description">Bring your community together with music that sounds good, controls that feel simple, and a listening experience made for your server.</p>
+        <div class="hero-actions">
+          <a class="button button-primary invite-link" href="#invite">Add Kira to Discord <span>↗</span></a>
+          <a class="button button-secondary" href="#features">Explore features <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">♪</span> Made for listening together.</div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="player-card">
+          <div class="player-top"><span class="player-label"><i></i> NOW PLAYING</span><span class="equalizer"><b></b><b></b><b></b><b></b></span></div>
+          <div class="album-art"><div class="art-glow"></div><span>♫</span></div>
+          <div class="track-info"><div><h3>Your next favourite track</h3><p>Kira Music • Music session</p></div><span class="heart">♡</span></div>
+          <div class="progress"><span></span></div><div class="time-row"><span>1:24</span><span>3:48</span></div>
+          <div class="player-controls"><span>↶</span><span class="play-button">▶</span><span>↷</span></div>
+          <div class="player-bottom"><span>♫ &nbsp; High quality audio</span><span>•••</span></div>
+        </div>
+        <div class="floating-chip chip-top">✦ Smooth playback</div>
+        <div class="floating-chip chip-bottom">♫ Listening together</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Kira Music highlights"><div class="ticker-track"><span>♫ MUSIC WITHOUT THE FUSS</span><b>✦</b><span>MADE FOR YOUR COMMUNITY</span><b>✦</b><span>YOUR SERVER. YOUR SOUND.</span><b>✦</b><span>♫ MUSIC WITHOUT THE FUSS</span><b>✦</b><span>MADE FOR YOUR COMMUNITY</span><b>✦</b></div></section>
+
+    <section class="section-wrap section-block" id="features">
+      <div class="section-heading reveal"><span class="eyebrow">WHY KIRA?</span><h2>Everything you need.<br><span class="gradient-text">Nothing in your way.</span></h2><p>A music experience designed to keep the focus where it belongs — on the sound and the people listening.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="feature-icon purple">♫</div><h3>Effortless music</h3><p>Play and manage music in your voice channel with an easy-to-use command experience.</p><span class="card-index">01 / PLAY</span></article>
+        <article class="feature-card reveal"><div class="feature-icon blue">◫</div><h3>Simple controls</h3><p>Keep playback actions close with clear controls and a tidy listening interface.</p><span class="card-index">02 / CONTROL</span></article>
+        <article class="feature-card reveal"><div class="feature-icon pink">♧</div><h3>Made for everyone</h3><p>Bring your server together with music features that are easy for members to discover.</p><span class="card-index">03 / CONNECT</span></article>
+      </div>
+    </section>
+
+    <section class="command-section" id="commands">
+      <div class="section-wrap command-layout">
+        <div class="section-heading reveal"><span class="eyebrow">QUICK START</span><h2>Your music.<br><span class="gradient-text">Your commands.</span></h2><p>Get started with a few simple commands. Check the bot's help command for the latest available options.</p><a class="text-link" href="#invite">Get Kira Music <span>↗</span></a></div>
+        <div class="command-list reveal">
+          <div class="command-row"><span class="command-symbol">▶</span><div><strong>/play</strong><small>Play a track or search for music</small></div><kbd>01</kbd></div>
+          <div class="command-row"><span class="command-symbol">Ⅱ</span><div><strong>/pause</strong><small>Pause the current track</small></div><kbd>02</kbd></div>
+          <div class="command-row"><span class="command-symbol">≫</span><div><strong>/skip</strong><small>Move to the next track</small></div><kbd>03</kbd></div>
+          <div class="command-row"><span class="command-symbol">☷</span><div><strong>/queue</strong><small>See what's coming up next</small></div><kbd>04</kbd></div>
+          <div class="command-row"><span class="command-symbol">⌕</span><div><strong>/help</strong><small>Explore available commands</small></div><kbd>05</kbd></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block faq-section" id="faq">
+      <div class="section-heading reveal"><span class="eyebrow">GOT QUESTIONS?</span><h2>Good to <span class="gradient-text">know.</span></h2></div>
+      <div class="faq-list reveal">
+        <details><summary>How do I add Kira Music to my server?<span>＋</span></summary><p>Use the official invite link once it has been added to the site configuration. Make sure you have permission to add apps to your server.</p></details>
+        <details><summary>How do I see all commands?<span>＋</span></summary><p>Invite Kira Music and use its help command in Discord to view the commands currently available.</p></details>
+        <details><summary>Where can I get support?<span>＋</span></summary><p>Use the official support server link once it has been configured below.</p></details>
+      </div>
+    </section>
+
+    <section class="section-wrap final-cta" id="invite">
+      <div class="cta-card reveal"><div class="cta-spark">✦</div><span class="eyebrow">READY WHEN YOU ARE</span><h2>Let the good sound <span class="gradient-text">begin.</span></h2><p>Bring Kira Music into your Discord community.</p><div class="hero-actions centered"><a class="button button-primary invite-link" href="#invite">Add to Discord <span>↗</span></a><a class="button button-secondary support-link" href="#support">Join support <span>↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap" id="support"><a class="brand" href="#home"><span class="brand-mark">♫</span><span>KIRA<span class="brand-muted"> MUSIC</span></span></a><span>Made for the moments you share. <b>© <span id="year"></span> Kira Music</b></span><a class="back-top" href="#home">Back to top ↑</a></footer>
+</body>
+</html>
